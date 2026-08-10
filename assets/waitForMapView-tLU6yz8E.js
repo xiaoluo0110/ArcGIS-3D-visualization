@@ -1,1 +1,0 @@
-function u(e={}){const i=e.timeout??2e4,a=e.interval??100;return new Promise((s,w)=>{const c=Date.now(),n=()=>{var o;const t=(o=window.ArcCIM)==null?void 0:o.view,r=t==null?void 0:t.map;if(t&&r){s({view:t,map:r});return}if(Date.now()-c>=i){w(new Error("地图未就绪，请稍后重试"));return}setTimeout(n,a)};n()})}export{u as w};
